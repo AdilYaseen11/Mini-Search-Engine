@@ -1,7 +1,3 @@
-// Document.h
-// Module 10.1: Document Management
-// One Document = one web page / resource in our collection.
-
 #ifndef DOCUMENT_H
 #define DOCUMENT_H
 
